@@ -1,0 +1,13 @@
+Practica 1: Instalacion y configuracion de Docker
+sudo dnf install docker -y
+sudo systemctl start docker
+sudo systemctl enable docker
+sudo systemctl status docker
+sudo docker pull nginx
+docker images
+sudo mkdir /home/website
+sudo chmod -R 755 /home/website
+nano /home/website/index.html
+sudo docker run -d -p 8888:80 -v /home/website:/usr/share/nginx/html:Z --name webserver nginx
+docker ps
+127.0.0.1:8888
